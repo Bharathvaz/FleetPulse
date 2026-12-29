@@ -1,0 +1,22 @@
+{
+  "raw": 10200960,
+  "duplicates": 100800,
+  "rejected": 20160,
+  "unique": 10080000,
+  "late": 20000,
+  "gaps": 5000,
+  "stalls": 3727,
+  "restored_normal": 4000,
+  "restored_stall": 1000,
+  "replay_differences": 0,
+  "transport": {
+    "mode": "Apache Kafka",
+    "messages": 1250,
+    "bytes": 204879280,
+    "rows": 10200960
+  },
+  "vehicles": 2500,
+  "days": 14,
+  "seed": 226,
+  "stage_seconds": 65.02
+}

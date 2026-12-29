@@ -1,0 +1,16 @@
+VERSION "FleetPulse synthetic battery message v1"
+
+NS_ :
+
+BS_:
+
+BU_: Battery Gateway
+
+BO_ 801 PackStatus: 8 Battery
+ SG_ Soc : 0|16@1+ (0.1,0) [0|100] "%" Gateway
+ SG_ Power : 16|16@1+ (0.01,0) [0|300] "kW" Gateway
+ SG_ Temp : 32|8@1+ (1,-40) [-40|120] "degC" Gateway
+ SG_ Spread : 40|8@1+ (1,0) [0|255] "mV" Gateway
+ SG_ Plugged : 48|1@1+ (1,0) [0|1] "" Gateway
+ SG_ Requested : 49|1@1+ (1,0) [0|1] "" Gateway
+ SG_ Counter : 56|8@1+ (1,0) [0|255] "" Gateway

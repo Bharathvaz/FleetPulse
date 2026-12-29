@@ -1,0 +1,12 @@
+{
+  "raw": 10200960,
+  "rejected": 20160,
+  "pending": 0,
+  "vehicle_days": 35000,
+  "accepted": 10080000,
+  "duplicate_keys": 0,
+  "late": 20000,
+  "invalid_values": 0,
+  "coverage_errors": 0,
+  "aggregate_mismatches": 0
+}

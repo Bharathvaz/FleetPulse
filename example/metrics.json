@@ -1,0 +1,33 @@
+{
+  "target": "service_next_day",
+  "unit": "vehicle-day",
+  "features": [
+    "peak_temp_c",
+    "avg_spread_mv",
+    "energy_kwh",
+    "min_soc",
+    "max_soc",
+    "stall_minutes"
+  ],
+  "synthetic": true,
+  "train_rows": 25000,
+  "train_last_day": 9,
+  "test_rows": 5000,
+  "test_first_day": 11,
+  "test_last_day": 12,
+  "positive_labels": 805,
+  "prevalence": 0.161,
+  "xgboost": {
+    "roc_auc": 0.82988,
+    "average_precision": 0.50735,
+    "cases_in_top_decile": 282,
+    "reviewed": 500
+  },
+  "temperature_only": {
+    "roc_auc": 0.7738,
+    "average_precision": 0.38524,
+    "cases_in_top_decile": 224,
+    "reviewed": 500
+  },
+  "brier": 0.10456
+}

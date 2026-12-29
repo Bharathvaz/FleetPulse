@@ -1,0 +1,10 @@
+.venv/
+.env
+__pycache__/
+.ruff_cache/
+.pytest_cache/
+*.pyc
+*.log
+build/
+.DS_Store
+docs/INTERVIEW.md

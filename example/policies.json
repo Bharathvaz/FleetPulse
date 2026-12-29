@@ -1,0 +1,23 @@
+{
+  "after_replay": {
+    "vehicle_days": 35000,
+    "true_positive": 3727,
+    "false_positive": 0,
+    "false_negative": 0,
+    "true_negative": 31273
+  },
+  "assume_zero": {
+    "vehicle_days": 35000,
+    "true_positive": 3727,
+    "false_positive": 4000,
+    "false_negative": 0,
+    "true_negative": 27273
+  },
+  "ignore_gaps": {
+    "vehicle_days": 35000,
+    "true_positive": 2727,
+    "false_positive": 0,
+    "false_negative": 1000,
+    "true_negative": 31273
+  }
+}
